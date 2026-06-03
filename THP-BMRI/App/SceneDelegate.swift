@@ -11,7 +11,11 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         options connectionOptions: UIScene.ConnectionOptions
     ) {
         guard let windowScene = scene as? UIWindowScene else { return }
+        #if DEBUG
+        let window = DebugWindow(windowScene: windowScene)
+        #else
         let window = UIWindow(windowScene: windowScene)
+        #endif
         appRouter.bootstrap(in: window)
         self.window = window
     }
