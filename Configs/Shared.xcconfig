@@ -1,0 +1,6 @@
+// Settings shared across Debug and Release.
+#include "Secrets.xcconfig"
+
+// NewsAPI base URL. The `$()` splits the `//` so the xcconfig parser
+// does not treat it as a comment; the expanded value is https://newsapi.org/v2
+NEWS_API_BASE_URL = https:/$()/newsapi.org/v2

@@ -1,0 +1,2 @@
+#include? "../Pods/Target Support Files/Pods-THP-BMRI/Pods-THP-BMRI.debug.xcconfig"
+#include "Shared.xcconfig"

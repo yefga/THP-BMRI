@@ -1,0 +1,66 @@
+PODS:
+  - Alamofire (5.11.1)
+  - CwlCatchException (2.2.1):
+    - CwlCatchExceptionSupport (~> 2.2.1)
+  - CwlCatchExceptionSupport (2.2.1)
+  - CwlMachBadInstructionHandler (2.2.2)
+  - CwlPosixPreconditionTesting (2.2.2)
+  - CwlPreconditionTesting (2.2.2):
+    - CwlCatchException (~> 2.2.1)
+    - CwlMachBadInstructionHandler (~> 2.2.2)
+    - CwlPosixPreconditionTesting (~> 2.2.2)
+  - FLEX (5.22.10)
+  - netfox (1.21.0)
+  - Nimble (13.8.0):
+    - CwlPreconditionTesting (~> 2.2.0)
+  - Quick (7.6.2)
+  - Realm (10.54.6):
+    - Realm/Headers (= 10.54.6)
+  - Realm/Headers (10.54.6)
+  - RealmSwift (10.54.6):
+    - Realm (= 10.54.6)
+  - SnapKit (5.7.1)
+
+DEPENDENCIES:
+  - Alamofire (~> 5.9)
+  - FLEX (~> 5.22)
+  - netfox (~> 1.21)
+  - Nimble (~> 13.7)
+  - Quick (~> 7.6)
+  - RealmSwift (~> 10.54)
+  - SnapKit (~> 5.7)
+
+SPEC REPOS:
+  trunk:
+    - Alamofire
+    - CwlCatchException
+    - CwlCatchExceptionSupport
+    - CwlMachBadInstructionHandler
+    - CwlPosixPreconditionTesting
+    - CwlPreconditionTesting
+    - FLEX
+    - netfox
+    - Nimble
+    - Quick
+    - Realm
+    - RealmSwift
+    - SnapKit
+
+SPEC CHECKSUMS:
+  Alamofire: eec6cd8f73b242b59e34153a606a909eb9864b14
+  CwlCatchException: 7acc161b299a6de7f0a46a6ed741eae2c8b4d75a
+  CwlCatchExceptionSupport: 54ccab8d8c78907b57f99717fb19d4cc3bce02dc
+  CwlMachBadInstructionHandler: dae4fdd124d45c9910ac240287cc7b898f4502a1
+  CwlPosixPreconditionTesting: ecd095aa2129e740b44301c34571e8d85906fb88
+  CwlPreconditionTesting: 67a0047dd4de4382b93442c0e3f25207f984f35a
+  FLEX: f21ee4f498eed3f8a1eded66b21939fd3b7a22ce
+  netfox: 9d5cc727fe7576c4c7688a2504618a156b7d44b7
+  Nimble: 84982ec98b5dfc0ffe9ae2ed4c0b2fc57807c2d5
+  Quick: b8bec97cd4b9f21da0472d45580f763b801fc353
+  Realm: b1b3bc68162fa242132eb7eefbf91d7c40f36a85
+  RealmSwift: 456cfd82a4f23dff8e3456980999331ab69bbf3e
+  SnapKit: d612e99e678a2d3b95bf60b0705ed0a35c03484a
+
+PODFILE CHECKSUM: 401b756b15c5d8249fc0328f90ceddc8cc7c77ab
+
+COCOAPODS: 1.16.2

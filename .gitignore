@@ -1,0 +1,24 @@
+# macOS
+.DS_Store
+
+# Xcode
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+DerivedData/
+build/
+*.xcuserstate
+*.moved-aside
+
+# CocoaPods (generated; Podfile + Podfile.lock are committed)
+Pods/
+
+# Secrets
+Configs/Secrets.xcconfig
+
+# SwiftPM
+.build/
+
+# Misc
+*.log
+Mobile Assignment Task for iOS Job.md
