@@ -1,9 +1,32 @@
 import Foundation
 
-/// Composition root. Builds the long-lived collaborators (network client,
-/// repositories, use cases) once and hands them to the VIPER builders. Keeping
-/// construction here keeps the screens free of `init` wiring and makes them easy
-/// to test with fakes.
+/// Composition root. Builds the long-lived collaborators (network client, cache,
+/// repositories) once and vends use cases to the VIPER builders. Keeping
+/// construction here keeps the screens free of `init` wiring and easy to test
+/// with fakes.
 final class AppContainer {
-    // Populated in the core/data phases.
+
+    let httpClient: HTTPClient
+    let cache: CacheService
+    private let sourcesRepository: SourcesRepository
+    private let articlesRepository: ArticlesRepository
+
+    init() {
+        httpClient = AlamofireClient()
+        cache = RealmCacheService()
+        sourcesRepository = SourcesRepositoryImpl(client: httpClient, cache: cache)
+        articlesRepository = ArticlesRepositoryImpl(client: httpClient, cache: cache)
+    }
+
+    func makeGetCategoriesUseCase() -> GetCategoriesUseCase {
+        DefaultGetCategoriesUseCase()
+    }
+
+    func makeFetchSourcesUseCase() -> FetchSourcesUseCase {
+        DefaultFetchSourcesUseCase(repository: sourcesRepository)
+    }
+
+    func makeFetchArticlesUseCase() -> FetchArticlesUseCase {
+        DefaultFetchArticlesUseCase(repository: articlesRepository)
+    }
 }
