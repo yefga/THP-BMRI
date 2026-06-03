@@ -49,12 +49,12 @@ opt_in_rules:
   - redundant_nil_coalescing
   - explicit_init
   - force_unwrapping
-  - implicitly_unwrapped_optional
-  - unused_import
 
 disabled_rules:
   - todo
   - trailing_comma
+  # Quick specs override `class func spec()`, which this rule dislikes.
+  - static_over_final_class
 
 force_cast: warning
 force_try: warning

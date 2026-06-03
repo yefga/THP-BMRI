@@ -11,13 +11,13 @@ enum Log {
         case app
         case network
         case data
-        case ui
+        case interface
     }
 
     static let app = Log.make(.app)
     static let network = Log.make(.network)
     static let data = Log.make(.data)
-    static let ui = Log.make(.ui)
+    static let interface = Log.make(.interface)
 
     private static let subsystem = Bundle.main.bundleIdentifier ?? "com.thp.bmri.app"
 
