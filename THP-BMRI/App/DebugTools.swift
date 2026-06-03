@@ -11,6 +11,13 @@ enum DebugTools {
         #endif
     }
 
+    /// Toggles the FLEX UI inspector — wired to the shake gesture via `DebugWindow`.
+    static func toggleInspector() {
+        #if DEBUG && canImport(FLEX)
+        import_flex_toggle()
+        #endif
+    }
+
     #if DEBUG
     private static func startNetfox() {
         #if canImport(netfox)
@@ -20,10 +27,28 @@ enum DebugTools {
     #endif
 }
 
+#if DEBUG
+/// In debug builds, shaking the device opens FLEX so we can poke at the live UI.
+final class DebugWindow: UIWindow {
+    override func motionBegan(_ motion: UIEvent.EventSubtype, with event: UIEvent?) {
+        if motion == .motionShake { DebugTools.toggleInspector() }
+        super.motionBegan(motion, with: event)
+    }
+}
+#endif
+
 #if DEBUG && canImport(netfox)
 import netfox
 
 private func import_netfox_start() {
     NFX.sharedInstance().start()
+}
+#endif
+
+#if DEBUG && canImport(FLEX)
+import FLEX
+
+private func import_flex_toggle() {
+    FLEXManager.shared.toggleExplorer()
 }
 #endif

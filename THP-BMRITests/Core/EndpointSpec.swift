@@ -5,6 +5,7 @@ import Nimble
 final class EndpointSpec: QuickSpec {
     override class func spec() {
         describe("Endpoint") {
+            // swiftlint:disable:next force_unwrapping
             let baseURL = URL(string: "https://newsapi.org/v2")!
 
             it("appends the path to the base URL") {

@@ -11,7 +11,9 @@ struct APIConfig {
 
     init(bundle: Bundle = .main) {
         let urlString = bundle.object(forInfoDictionaryKey: "NewsAPIBaseURL") as? String ?? ""
-        self.baseURL = URL(string: urlString) ?? URL(string: "https://newsapi.org/v2")!
+        // swiftlint:disable:next force_unwrapping
+        let fallbackURL = URL(string: "https://newsapi.org/v2")!
+        self.baseURL = URL(string: urlString) ?? fallbackURL
         self.apiKey = bundle.object(forInfoDictionaryKey: "NewsAPIKey") as? String ?? ""
 
         if apiKey.isEmpty || apiKey == "your_newsapi_org_key_here" {
