@@ -1,3 +1,11 @@
+//
+//  ArticlesInteractor.swift
+//  THP-BMRI
+//
+//  Created by Yefga on 03/06/26.
+//  Copyright © 2026 Yefga. All rights reserved.
+//
+
 import Foundation
 
 /// Fetches a page of articles via the use case.

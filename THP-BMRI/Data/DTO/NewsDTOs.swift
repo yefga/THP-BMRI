@@ -1,3 +1,11 @@
+//
+//  NewsDTOs.swift
+//  THP-BMRI
+//
+//  Created by Yefga on 03/06/26.
+//  Copyright © 2026 Yefga. All rights reserved.
+//
+
 import Foundation
 
 /// Wire models that mirror NewsAPI's JSON exactly. They never leave the data
@@ -10,13 +18,13 @@ struct SourcesResponseDTO: Decodable {
 }
 
 struct SourceDTO: Decodable {
-    let id: String?
-    let name: String?
-    let description: String?
-    let url: String?
-    let category: String?
-    let language: String?
-    let country: String?
+    var id: String?
+    var name: String?
+    var description: String?
+    var url: String?
+    var category: String?
+    var language: String?
+    var country: String?
 }
 
 struct ArticlesResponseDTO: Decodable {
@@ -26,17 +34,17 @@ struct ArticlesResponseDTO: Decodable {
 }
 
 struct ArticleDTO: Decodable {
-    let source: ArticleSourceDTO?
-    let author: String?
-    let title: String?
-    let description: String?
-    let url: String?
-    let urlToImage: String?
-    let publishedAt: String?
-    let content: String?
+    var source: ArticleSourceDTO?
+    var author: String?
+    var title: String?
+    var description: String?
+    var url: String?
+    var urlToImage: String?
+    var publishedAt: String?
+    var content: String?
 }
 
 struct ArticleSourceDTO: Decodable {
-    let id: String?
-    let name: String?
+    var id: String?
+    var name: String?
 }

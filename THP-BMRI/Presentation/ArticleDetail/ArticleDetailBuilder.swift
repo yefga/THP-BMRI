@@ -1,3 +1,11 @@
+//
+//  ArticleDetailBuilder.swift
+//  THP-BMRI
+//
+//  Created by Yefga on 03/06/26.
+//  Copyright © 2026 Yefga. All rights reserved.
+//
+
 import UIKit
 
 /// Assembles the article detail module.

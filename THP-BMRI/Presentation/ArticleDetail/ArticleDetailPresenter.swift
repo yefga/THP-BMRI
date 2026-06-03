@@ -1,3 +1,11 @@
+//
+//  ArticleDetailPresenter.swift
+//  THP-BMRI
+//
+//  Created by Yefga on 03/06/26.
+//  Copyright © 2026 Yefga. All rights reserved.
+//
+
 import Foundation
 
 /// Coordinates the web view: kicks off the load, toggles the progress bar, and

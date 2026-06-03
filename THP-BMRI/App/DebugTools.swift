@@ -1,3 +1,11 @@
+//
+//  DebugTools.swift
+//  THP-BMRI
+//
+//  Created by Yefga on 03/06/26.
+//  Copyright © 2026 Yefga. All rights reserved.
+//
+
 import Foundation
 
 /// Wires up the in-simulator debugging helpers (netfox for network inspection,
@@ -41,7 +49,25 @@ final class DebugWindow: UIWindow {
 import netfox
 
 private func import_netfox_start() {
-    NFX.sharedInstance().start()
+    let nfx = NFX.sharedInstance()
+
+    // Only keep newsapi.org traffic in the log. Images, fonts, and other
+    // static assets clutter the list and make it hard to spot API calls.
+    nfx.ignoreURLs([
+        // Generic asset extensions
+        ".png", ".jpg", ".jpeg", ".gif", ".webp", ".svg",
+        ".woff", ".woff2", ".ttf", ".otf",
+        ".css", ".js",
+        // Common image CDNs articles link to
+        "cloudinary.com",
+        "images.unsplash.com",
+        "media.cnn.com",
+        "ichef.bbci.co.uk",
+        "i.guim.co.uk",
+        "static.reuters.com"
+    ])
+
+    nfx.start()
 }
 #endif
 
