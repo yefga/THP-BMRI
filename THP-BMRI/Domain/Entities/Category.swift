@@ -1,3 +1,11 @@
+//
+//  Category.swift
+//  THP-BMRI
+//
+//  Created by Yefga on 03/06/26.
+//  Copyright © 2026 Yefga. All rights reserved.
+//
+
 import Foundation
 
 /// A NewsAPI news category. The set is fixed by the API, so we model it as a

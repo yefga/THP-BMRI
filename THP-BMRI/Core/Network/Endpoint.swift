@@ -1,3 +1,11 @@
+//
+//  Endpoint.swift
+//  THP-BMRI
+//
+//  Created by Yefga on 03/06/26.
+//  Copyright © 2026 Yefga. All rights reserved.
+//
+
 import Foundation
 
 /// A value-type description of a single request: where it goes and how. It owns

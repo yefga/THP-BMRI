@@ -1,3 +1,11 @@
+//
+//  HTTPMethod.swift
+//  THP-BMRI
+//
+//  Created by Yefga on 03/06/26.
+//  Copyright © 2026 Yefga. All rights reserved.
+//
+
 import Foundation
 
 /// HTTP verbs we actually use. NewsAPI is read-only, so today this is just GET,

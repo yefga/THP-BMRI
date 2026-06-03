@@ -1,3 +1,11 @@
+//
+//  APIConfig.swift
+//  THP-BMRI
+//
+//  Created by Yefga on 03/06/26.
+//  Copyright © 2026 Yefga. All rights reserved.
+//
+
 import Foundation
 
 /// Reads the API base URL and key from the build configuration (Info.plist keys

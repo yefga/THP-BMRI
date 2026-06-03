@@ -1,3 +1,11 @@
+//
+//  ArticlesRepositoryImpl.swift
+//  THP-BMRI
+//
+//  Created by Yefga on 03/06/26.
+//  Copyright © 2026 Yefga. All rights reserved.
+//
+
 import Foundation
 
 /// Articles repository. The first unfiltered page is cached per source for an
