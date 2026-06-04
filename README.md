@@ -58,15 +58,4 @@ DesignSystem  shared -View components: shimmer, error/timeout, empty, liquid gla
 3. **Sources** — `/top-headlines/sources`. The API returns all at once, so search and endless
    scrolling are **client-side**.
 4. **Articles** — `/everything`. Pagination and search are **server-side** (search debounced).
-5. **Detail** — the article opens in a `WKWebView` with a progress bar and share.
-
-## Conventions
-
-- **Tooling** — XcodeGen + CocoaPods + SwiftLint (`…Screen` for screens, `…View` for
-  components, 3-char min identifiers). netfox + FLEX (shake) in DEBUG only.
-- **Tests** — Quick/Nimble cover the network/mappers/repositories and the presenters
-  (states, filtering, both pagination styles), with the network and cache faked.
-- **Git** — git-flow (`main` ← `develop` ← features) with conventional commits.
-- **Deployment target: iOS 13.** The brief's "iOS 12" and "latest dependencies" conflict
-  (current Alamofire/Quick/Nimble need iOS 13+); the liquid-glass component still degrades to a
-  blur on 13.
+5. **Detail** — the article opens in a `WKWebView` with a progress bar and shar
